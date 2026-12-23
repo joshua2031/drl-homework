@@ -1,0 +1,17 @@
+# Track Python source and repository documentation only.
+*
+!*/
+!/.gitignore
+!/README.md
+!/hw[1-7]/deep_rl/**/*.py
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/
+expert_data/
+checkpoints/
+logs/
+results/
+output/
+tmp/
