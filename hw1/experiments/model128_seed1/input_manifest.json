@@ -1,0 +1,25 @@
+{
+  "sha256": {
+    "deep_rl/agents/base_agent.py": "0c8a909df29b5c988550577a07a8a9315f5f909acc8f797b088196430813058b",
+    "deep_rl/agents/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "deep_rl/agents/bc_agent.py": "2e7ffe229b23ba1a90bca8f66365a54c3431264c9b67b1e62608d1fd62e61803",
+    "deep_rl/policies/loaded_gaussian_policy.py": "4e7bbdb3c50809ea2e1a838d07ff6274e4cb5f8a8e674cf40b3df9035651650d",
+    "deep_rl/policies/base_policy.py": "7382765365a38e3b8a2032b8ae4396086eab52a996490d9f897ea81431e08db9",
+    "deep_rl/policies/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "deep_rl/policies/MLP_policy.py": "a8811205395e951e51d16a5256356ade9e6ff3a491d7ddc287ea5542a05af128",
+    "deep_rl/scripts/parse_tensorboard.py": "3e0cc20d5a855112d405332b3c5ac4431fe582979951fc6f40b2f5c418ee0049",
+    "deep_rl/scripts/run_hw1.py": "a6684536e8eebc4247612905496db2ab2b156a7cef4be42e2da22ec1efd806c5",
+    "deep_rl/infrastructure/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "deep_rl/infrastructure/logger.py": "233bea6d1ebd1c5208ee0f073812fd52e3f410a39e4b1554e4995fa7b3a401c5",
+    "deep_rl/infrastructure/pytorch_util.py": "92ef7d414b9046f3d5c0eae47a0e7437f953bca3eef21d89aad6a890732c126f",
+    "deep_rl/infrastructure/utils.py": "335ee6b332c7e84e0a40976dffeea04479bea0f7d1cea786e5c8ac00f9e28470",
+    "deep_rl/infrastructure/replay_buffer.py": "1188bd0358e48ea85b82c054d96f6f41d2d0f67a54d7d7d268ff8531729f79ca",
+    "deep_rl/infrastructure/bc_trainer.py": "f98f97de7c37ccf59d57fcc5d75ab40487ef45779f0ed782ba5d881c73eca85f",
+    "deep_rl/expert_data/expert_data_HalfCheetah-v4.pkl": "51a79d0e25515cb6511c84f53bf88cb7c0ca9b75df7916e953b801113a26f2ba",
+    "deep_rl/policies/experts/HalfCheetah.pkl": "f26c60dd80a4bedecf8a82463e07fde6c168004f07df1b8880b07658666a0862",
+    "run_multiseed_comparison.py": "086f54a9678c2bb32c8e719de782077b92c5faba8836f2f811292eadeb2a4b47",
+    "requirements.txt": "f16e91f1fcd374824d49d42f053cc9abf031c39f1669c0d48b516f0a431cbcfd",
+    "setup.py": "856582c447959f06e5f0d5b1dac698d00af16cd12bf2e426bfc1ceb51e3d8f50",
+    "run_model128_seed1.py": "df2b4928deda134ca8b0c1a9cbae3a24635e9af8f8ad7362005ba857b73f0955"
+  }
+}

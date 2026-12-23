@@ -1,9 +1,19 @@
-# Track Python source and repository documentation only.
+# Track source, experiment settings and the public report for each assignment.
 *
 !*/
 !/.gitignore
 !/README.md
 !/hw[1-7]/deep_rl/**/*.py
+!/hw[1-7]/report.pdf
+!/hw1/experiments/model128_seed1/*.py
+!/hw1/experiments/model128_seed1/input_manifest.json
+!/hw2/experiment_tools/*.py
+!/hw2/experiment_tools/strict_assignment_commands.sh
+!/hw2/experiment_tools/experiments.json
+!/hw[346]/experiments/**/*.yaml
+!/hw7/experiment_work/feedback_setup_cell.py
+!/hw7/experiment_work/final_evaluation_human.py
+!/hw7/experiment_work/hopper_human_final/final_evaluation_hopper.py
 
 __pycache__/
 .ipynb_checkpoints/
@@ -15,3 +25,5 @@ logs/
 results/
 output/
 tmp/
+experiment_results*/
+strict_results/
